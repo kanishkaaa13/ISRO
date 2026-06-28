@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas
+lightkurve>=2.6.0
+astropy>=8.0.0
+matplotlib
+scipy
+xgboost
+scikit-learn

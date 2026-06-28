@@ -1,0 +1,15 @@
+# Ignore large MAST FITS data downloads
+data/mastDownload/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
